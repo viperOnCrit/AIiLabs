@@ -18,8 +18,8 @@ def save_img(path, arr):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--image', default='../data/sample.png')
-    ap.add_argument('--save_dir', default='../results')
+    ap.add_argument('--image', default='data\sample.png')
+    ap.add_argument('--save_dir', default='results')
     ap.add_argument('--stride', type=int, default=1)
     ap.add_argument('--padding', type=int, default=1, help='Try 0 or 1 for 3x3 kernels')
     args = ap.parse_args()
